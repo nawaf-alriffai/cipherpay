@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | CipherPay AI</title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="css/dashboard.css">
+
+</head>
+
+<body>
+
+<!-- ==========================
+     SIDEBAR
+========================== -->
+
+<aside class="sidebar">
+
+    <div class="logo">
+
+        <i class="fa-solid fa-shield-halved"></i>
+
+        <h2>CipherPay AI</h2>
+
+    </div>
+
+    <ul>
+
+        <li class="active">
+
+            <i class="fa-solid fa-house"></i>
+
+            Dashboard
+
+        </li>
+
+        <li>
+
+            <i class="fa-solid fa-credit-card"></i>
+
+            Transactions
+
+        </li>
+
+        <li>
+
+            <i class="fa-solid fa-robot"></i>
+
+            AI Simulator
+
+        </li>
+
+        <li>
+
+            <i class="fa-solid fa-link"></i>
+
+            Blockchain
+
+        </li>
+
+        <li>
+
+            <i class="fa-solid fa-user-secret"></i>
+
+            Investigations
+
+        </li>
+
+        <li>
+
+            <i class="fa-solid fa-chart-line"></i>
+
+            Reports
+
+        </li>
+
+        <li>
+
+            <i class="fa-solid fa-circle-info"></i>
+
+            About
+
+        </li>
+
+    </ul>
+
+</aside>
+
+<!-- ==========================
+     MAIN
+========================== -->
+
+<div class="main">
+
+<!-- Header -->
+
+<header>
+
+<h1>
+
+Dashboard
+
+</h1>
+
+<div class="profile">
+
+<i class="fa-solid fa-bell"></i>
+
+<span>
+
+Administrator
+
+</span>
+
+</div>
+
+</header>
+
+<!-- Cards -->
+
+<section class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-credit-card"></i>
+
+<h3>Transactions</h3>
+
+<h2>8,532</h2>
+
+<p>Today</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-triangle-exclamation"></i>
+
+<h3>Fraud Detected</h3>
+
+<h2>152</h2>
+
+<p>High Risk</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-circle-check"></i>
+
+<h3>Approved</h3>
+
+<h2>8,290</h2>
+
+<p>Successful</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-link"></i>
+
+<h3>Blockchain Records</h3>
+
+<h2>8,532</h2>
+
+<p>Verified</p>
+
+</div>
+
+</section>
+
+<!-- Transaction Table -->
+
+<section class="table-section">
+
+<h2>
+
+Recent Transactions
+
+</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>Customer</th>
+
+<th>Amount</th>
+
+<th>Method</th>
+
+<th>Risk</th>
+
+<th>Status</th>
+
+</tr>
+
+</thead>
+
+<tbody id="transactionTable">
+
+</tbody>
+
+</table>
+
+</section>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

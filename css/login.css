@@ -1,0 +1,399 @@
+/* ==========================================
+   RESET
+========================================== */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:linear-gradient(135deg,#eef4ff,#dbeafe);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:100vh;
+
+}
+
+/* ==========================================
+   LOGIN CONTAINER
+========================================== */
+
+.container{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+
+}
+
+/* ==========================================
+   LOGIN CARD
+========================================== */
+
+.login-card{
+
+    width:100%;
+    max-width:500px;
+
+    background:#fff;
+
+    border-radius:25px;
+
+    padding:45px;
+
+    box-shadow:
+    0 20px 45px rgba(0,0,0,.10);
+
+    animation:fadeIn .6s ease;
+
+}
+
+/* ==========================================
+   LOGO
+========================================== */
+
+.logo{
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+}
+
+.logo i{
+
+    font-size:70px;
+
+    color:#2563eb;
+
+    margin-bottom:15px;
+
+}
+
+.logo h1{
+
+    font-size:48px;
+
+    color:#0f172a;
+
+    font-weight:700;
+
+}
+
+.logo p{
+
+    margin-top:10px;
+
+    color:#64748b;
+
+    font-size:20px;
+
+}
+
+/* ==========================================
+   WELCOME
+========================================== */
+
+.welcome{
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+}
+
+.welcome h2{
+
+    font-size:34px;
+
+    color:#111827;
+
+    margin-bottom:10px;
+
+}
+
+.welcome p{
+
+    color:#6b7280;
+
+    font-size:20px;
+
+}
+
+/* ==========================================
+   INPUT GROUP
+========================================== */
+
+.input-group{
+
+    position:relative;
+
+    margin-bottom:22px;
+
+}
+
+.input-group i{
+
+    position:absolute;
+
+    left:18px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    color:#2563eb;
+
+    font-size:18px;
+
+}
+
+.input-group input{
+
+    width:100%;
+
+    padding:15px 18px 15px 50px;
+
+    border:2px solid #dbe4f0;
+
+    border-radius:12px;
+
+    font-size:16px;
+
+    transition:.3s;
+
+    background:#fafcff;
+
+}
+
+.input-group input:focus{
+
+    outline:none;
+
+    border-color:#2563eb;
+
+    background:white;
+
+    box-shadow:0 0 0 4px rgba(37,99,235,.12);
+
+}
+
+/* ==========================================
+   REMEMBER
+========================================== */
+
+.remember{
+
+    display:flex;
+
+    align-items:center;
+
+    margin:18px 0 25px;
+
+}
+
+.remember label{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    color:#374151;
+
+}
+
+.remember input{
+
+    width:18px;
+
+    height:18px;
+
+}
+
+/* ==========================================
+   BUTTON
+========================================== */
+
+button{
+
+    width:100%;
+
+    border:none;
+
+    padding:16px;
+
+    border-radius:12px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-2px);
+
+    box-shadow:0 12px 20px rgba(37,99,235,.30);
+
+}
+
+/* ==========================================
+   ERROR
+========================================== */
+
+#errorMessage,
+#error{
+
+    text-align:center;
+
+    color:#ef4444;
+
+    margin-bottom:15px;
+
+    font-size:14px;
+
+    min-height:18px;
+
+}
+
+/* ==========================================
+   DEMO BOX
+========================================== */
+
+.demo-box,
+.demo{
+
+    margin-top:35px;
+
+    background:#f8fbff;
+
+    border:1px solid #dbeafe;
+
+    border-radius:15px;
+
+    padding:22px;
+
+}
+
+.demo-box h3,
+.demo h3{
+
+    color:#2563eb;
+
+    margin-bottom:12px;
+
+    font-size:20px;
+
+}
+
+.demo-box p,
+.demo p{
+
+    margin:6px 0;
+
+    color:#374151;
+
+    font-size:15px;
+
+}
+
+.demo strong{
+
+    color:#111827;
+
+}
+
+/* ==========================================
+   ANIMATION
+========================================== */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media(max-width:600px){
+
+.login-card{
+
+    padding:30px;
+
+}
+
+.logo h1{
+
+    font-size:36px;
+
+}
+
+.logo p{
+
+    font-size:17px;
+
+}
+
+.welcome h2{
+
+    font-size:28px;
+
+}
+
+.welcome p{
+
+    font-size:17px;
+
+}
+
+}
